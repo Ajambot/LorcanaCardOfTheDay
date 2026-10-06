@@ -20,6 +20,7 @@ int main() {
     ref.insert({"011", 242});
     ref.insert({"012", 242});
     ref.insert({"013", 245});
+    ref.insert({"014", 242});
     string set, cardNumber;
     random_device rd;
     mt19937 gen(rd());
